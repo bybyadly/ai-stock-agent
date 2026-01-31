@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+transformers
+torch
+sqlalchemy
+psycopg2-binary
